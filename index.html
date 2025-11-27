@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dynamic Table</title>
+    <meta charset="utf-8">
+    <link href="styles.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> --> 
+
+</head>
+<body class="bg-info">
+    
+    <div class="container py-5">
+    <h1 class="text-center mb-4 text-light">Dynamic Multiplication Table</h1>
+    <div id="tabs">
+        <ul>
+        <li><a href="#tabs-1">Parameters</a></li>
+        </ul>
+        <div id="tabs-1">
+            <div class="card shadow-lg p-4">
+                <h2 class="text-center mb-4 text-primary">Parameters</h2>
+                <form>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="Min_X_value" class="form-label">Minimum X value (between -50 to 50):</label><br>
+                        <input type="text" id="Min_X" name="Min_X" class="form-control" placeholder="E.g. 1"><br>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="Max_X_value" class="form-label">Maximum X value (between -50 to 50):</label><br>
+                        <input type="text" id="Max_X" name="Max_X" class="form-control" placeholder="E.g. 2"><br>
+                    </div>
+                    <div id="slider_X"></div> <!-- for the X axis slider -->
+                    <div class="col-md-6">
+                        <label for="Min_Y_value" class="form-label">Minimum Y value (between -50 to 50):</label><br>
+                        <input type="text" id="Min_Y" name="Min_Y" class="form-control" placeholder="E.g. 3"><br>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="Max_Y_value" class="form-label">Maximum Y value (between -50 to 50):</label><br>
+                        <input type="text" id="Max_Y" name="Max_Y" class="form-control" placeholder="E.g. 4"><br><br>
+                    </div>
+                    <div id="slider_Y"></div> <!-- for the Y axis slider -->
+                    <input type="submit" value="Submit" class="btn btn-primary btn-lg">
+                </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <button id="delete-all" class="btn btn-danger mt-3" style="display:none;">Delete All Tables</button>
+    <!-- ^^ for the tabs -->
+    </div>
+    
+    <!-- <p id="errorMessage" class="text-warning mt-3 fw-bold text-center"></p> -->
+
+
+
+    <!-- ajax.googleapis.com gets the Jquery library hosted by Google servers and makes it cached in the users browser-->
+    <!-- I don't think it makes a difference but might as well becasue I know most people use google -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> <!-- main library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+    <!-- ^^ Jquery UI library -->
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.13.2/themes/smoothness/jquery-ui.css">
+    <!-- ^^ Jquery UI  css for slider and tabs -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    <!-- this ^^ is for the validate plugin -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+.table-container 
+{
+  max-width: 90%;
+  max-height: 80vh;
+  overflow: auto;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#multTable 
+{
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  min-width: max-content;
+}
+
+/* The x and y axis */
+#multTable th 
+{
+  background: linear-gradient(135deg, #007bff, #66b2ff);
+  color: white;
+  padding: 10px;
+  border: 1px solid #b3d9ff;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+#multTable tr th:first-child 
+{
+  left: 0;
+  position: sticky;
+  background: linear-gradient(135deg, #0056b3, #3399ff);
+  z-index: 3;
+}
+
+/* Table data cells */
+#multTable td 
+{
+  padding: 10px;
+  border: 1px solid #cce5ff;
+  background: linear-gradient(145deg, #e6f2ff, #cce0ff);
+  color: #003366;
+  transition: background 0.4s ease, transform 0.2s ease;
+}
+
+/* makes it pop out when you hover on it*/
+#multTable td:hover 
+{
+  background: linear-gradient(145deg, #cce5ff, #b3d9ff);
+  transform: scale(1.03);
+}
+
+
+/* The Jquery plugin creates this label, <label class="error"> automatically*/
+label.error 
+{
+  color: #dc3545; /* the same red as 'Danger' for bootstrap*/
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-top: 5px;
+  display: block; 
+}
+
+/* Highlights the input box when there is an invalid input */
+input.error 
+{
+  border: 2px solid #dc3545;
+  background-color: #fff8f8;
+}
+
+/* For the tabs */
+/* Style for the Tab Container */
+#tabs 
+{
+  margin-top: 20px;
+}
+
+/* Style for the 'X' icon on tabs */
+#tabs li .ui-icon-close
+{
+  float: left;
+  margin: 0.4em 0.2em 0 0;
+  cursor: pointer;
+}
